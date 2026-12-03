@@ -1,0 +1,124 @@
+/* Portfolio Website - style.css */
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222222;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #1a56db;
+}
+
+/* Skip link */
+#skip-link {
+  display: block;
+  padding: 5px;
+  background-color: #eeeeee;
+}
+
+/* Header and navigation */
+header {
+  background-color: #1a56db;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header h1 {
+  margin-top: 40px;
+}
+
+/* Sections */
+section {
+  padding: 30px;
+  text-align: center;
+  border-bottom: 1px solid #cccccc;
+}
+
+h2 {
+  color: #1a56db;
+}
+
+/* About */
+img {
+  border: 3px solid #1a56db;
+  border-radius: 50%;
+}
+
+/* Projects */
+article {
+  background-color: #f2f2f2;
+  border: 1px solid #cccccc;
+  width: 300px;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+/* Skills table */
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 50%;
+}
+
+th, td {
+  border: 1px solid #999999;
+  padding: 8px;
+}
+
+th {
+  background-color: #1a56db;
+  color: white;
+}
+
+/* Contact form */
+form {
+  width: 300px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #999999;
+}
+
+button {
+  background-color: #1a56db;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+}
+
+/* Footer */
+footer {
+  background-color: #222222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+footer a {
+  color: #cccccc;
+}
